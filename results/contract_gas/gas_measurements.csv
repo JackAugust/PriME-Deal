@@ -1,0 +1,11 @@
+function,gas,scenario,contract
+list,180733,"full state machine, listing with all protocol fields",PriMEDealFull
+buy,319435,valid Groth16 proof; state updated and event emitted,PriMEDealFull
+reveal,253326,seller key encapsulation with proof verification,PriMEDealFull
+challengeRequest,31671,buyer opens dispute window,PriMEDealFull
+challenge,626721,audit + decapsulation + block-inconsistency proofs (3 proofs),PriMEDealFull
+settle,47869,dispute window expires without challenge,PriMEDealFull
+reclaim,45589,seller did not reveal within timeout,PriMEDealFull
+list,67781,minimal one-proof contract with packed listing,PriMEDealAgg
+buy,234240,"minimal one-proof contract, valid proof",PriMEDealAgg
+verifyProof,214347,single aggregated public input (estimate),PriMEDealAgg

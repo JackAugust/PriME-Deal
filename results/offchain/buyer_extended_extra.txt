@@ -1,0 +1,36 @@
+Extended Scalability and FP Stress Test
+
+[Extended] large_nb n_b=100 m=20 t_b=5 fake=0
+  => large_nb  100  20  5  0  2793.91  5.29  206.3  1.0  5.0  0.0  1.00
+
+[Extended] large_nb n_b=200 m=20 t_b=5 fake=0
+  => large_nb  200  20  5  0  6122.17  8.62  452.3  1.0  5.0  0.0  1.00
+
+[Extended] large_nb n_b=300 m=20 t_b=5 fake=0
+  => large_nb  300  20  5  0  8288.65  10.79  607.3  1.0  5.0  0.0  1.00
+
+[Extended] large_nb n_b=500 m=20 t_b=5 fake=0
+  => large_nb  500  20  5  0  22244.29  24.74  1643.7  1.0  5.0  0.0  1.00
+
+[Extended] large_m n_b=200 m=20 t_b=5 fake=0
+  => large_m  200  20  5  0  6733.98  9.23  500.7  1.0  5.0  0.0  1.00
+
+[Extended] large_m n_b=200 m=30 t_b=5 fake=0
+  => large_m  200  30  5  0  7467.21  9.97  551.3  1.0  5.0  0.0  1.00
+
+[Extended] large_m n_b=200 m=50 t_b=5 fake=0
+  => large_m  200  50  5  0  7755.11  10.26  575.7  1.0  5.0  0.0  1.00
+
+[Extended] fp_stress n_b=200 m=20 t_b=5 fake=0
+  => fp_stress  200  20  5  0  8975.33  11.48  666.0  1.0  5.0  0.0  1.00
+
+[Extended] fp_stress n_b=200 m=20 t_b=5 fake=10
+  => fp_stress  200  20  5  10  7187.67  9.69  531.7  1.0  5.0  0.0  1.00
+
+[Extended] fp_stress n_b=200 m=20 t_b=5 fake=20
+  => fp_stress  200  20  5  20  8264.84  10.76  613.0  1.0  5.0  0.0  1.00
+
+[Extended] fp_stress n_b=200 m=20 t_b=5 fake=50
+  => fp_stress  200  20  5  50  6328.83  8.83  467.7  1.0  5.0  0.0  1.00
+
+Extended results saved to prime_deal_extended_bench.csv

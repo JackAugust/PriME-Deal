@@ -1,0 +1,56 @@
+PriME‑Deal Full Performance Evaluation on BN254
+
+=== Micro‑benchmarks on BN254 ===
+pair (G1,G2) : 15.307 ms
+G1 ** ZR    : 0.574 ms
+G2 ** ZR    : 1.026 ms
+H1 to G2    : 0.053 ms
+H3 to ZR    : 0.001216 ms
+
+=== Seller Publish Time (BN254) ===
+n_b= 50  868.30 ms
+n_b=100  1730.49 ms
+n_b=200  3458.38 ms
+n_b=300  5194.15 ms
+n_b=500  8760.49 ms
+
+=== Buyer Reconstruction Performance (BN254) ===
+policy_sm n_b=10 m= 5 t_b=3 filter=Y recon=270.59ms pair=15.7 succ=1.00 fp=0.0
+policy_sm n_b=10 m= 5 t_b=3 filter=N recon=659.62ms pair=41.3 succ=1.00 fp=0.0
+policy_sm n_b=20 m= 5 t_b=3 filter=Y recon=587.83ms pair=36.7 succ=1.00 fp=0.0
+policy_sm n_b=20 m= 5 t_b=3 filter=N recon=1141.43ms pair=72.7 succ=1.00 fp=0.0
+policy_sm n_b=30 m= 5 t_b=3 filter=Y recon=832.43ms pair=52.3 succ=1.00 fp=0.0
+policy_sm n_b=30 m= 5 t_b=3 filter=N recon=1856.39ms pair=119.7 succ=1.00 fp=0.0
+policy_sm n_b=50 m= 5 t_b=3 filter=Y recon=1126.92ms pair=71.7 succ=1.00 fp=0.0
+policy_sm n_b=50 m= 5 t_b=3 filter=N recon=2800.52ms pair=180.3 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 3 t_b=3 filter=Y recon=553.90ms pair=34.3 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 3 t_b=3 filter=N recon=461.90ms pair=28.3 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 5 t_b=3 filter=Y recon=531.38ms pair=32.7 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 5 t_b=3 filter=N recon=1253.85ms pair=80.0 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 7 t_b=3 filter=Y recon=601.18ms pair=37.3 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 7 t_b=3 filter=N recon=1887.95ms pair=121.3 succ=1.00 fp=0.0
+attrs_sm n_b=20 m=10 t_b=3 filter=Y recon=443.12ms pair=26.7 succ=1.00 fp=0.0
+attrs_sm n_b=20 m=10 t_b=3 filter=N recon=2722.79ms pair=173.3 succ=1.00 fp=0.0
+threshold_sm n_b=20 m= 5 t_b=2 filter=Y recon=455.19ms pair=27.3 succ=1.00 fp=0.0
+threshold_sm n_b=20 m= 5 t_b=2 filter=N recon=1231.95ms pair=77.3 succ=1.00 fp=0.0
+threshold_sm n_b=20 m= 5 t_b=3 filter=Y recon=451.03ms pair=27.0 succ=1.00 fp=0.0
+threshold_sm n_b=20 m= 5 t_b=3 filter=N recon=1085.40ms pair=67.7 succ=1.00 fp=0.0
+threshold_sm n_b=20 m= 5 t_b=4 filter=Y recon=750.44ms pair=46.3 succ=1.00 fp=0.0
+threshold_sm n_b=20 m= 5 t_b=4 filter=N recon=969.84ms pair=61.0 succ=1.00 fp=0.0
+threshold_sm n_b=20 m= 5 t_b=5 filter=Y recon=779.93ms pair=48.7 succ=1.00 fp=0.0
+threshold_sm n_b=20 m= 5 t_b=5 filter=N recon=750.36ms pair=46.7 succ=1.00 fp=0.0
+
+--- Large scale ---
+large_nb n_b=100 recon=3889.22ms pair=251.5
+large_nb n_b=200 recon=9213.27ms pair=598.5
+large_nb n_b=300 recon=10132.67ms pair=655.0
+large_nb n_b=500 recon=16190.53ms pair=1050.5
+large_m m=20 recon=6244.39ms pair=406.5
+large_m m=30 recon=6869.55ms pair=444.0
+large_m m=50 recon=5766.59ms pair=371.5
+
+--- False‑positive stress ---
+fp_stress fake= 0 recon=7266.00ms pair=468.0 fp=0.0
+fp_stress fake=10 recon=6533.61ms pair=422.5 fp=0.0
+fp_stress fake=20 recon=10267.21ms pair=664.0 fp=0.0
+fp_stress fake=50 recon=6529.11ms pair=423.0 fp=0.0

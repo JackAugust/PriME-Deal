@@ -1,0 +1,364 @@
+[INFO] Using SS1024 symmetric pairing curve
+Curve: SS1024, symmetric pairing
+
+[Config] n_b=10, m=5, t_b=3, filter=Y
+  Round 1/3...
+  [seller] n_b=10, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=292.0ms, pairings=19, trials=1
+  Round 2/3...
+  [seller] n_b=10, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=264.8ms, pairings=17, trials=1
+  Round 3/3...
+  [seller] n_b=10, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=293.5ms, pairings=19, trials=1
+  => policy_size  10  5  3  Y  283.45  2.28  18.3  1.0  3.0  0.0  1.00
+
+[Config] n_b=10, m=5, t_b=3, filter=N
+  Round 1/3...
+  [seller] n_b=10, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=653.1ms, pairings=45, trials=1
+  Round 2/3...
+  [seller] n_b=10, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=459.7ms, pairings=31, trials=1
+  Round 3/3...
+  [seller] n_b=10, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=578.0ms, pairings=40, trials=1
+  => policy_size  10  5  3  N  563.60  2.56  38.7  1.0  5.0  0.0  1.00
+
+[Config] n_b=20, m=5, t_b=3, filter=Y
+  Round 1/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=711.1ms, pairings=49, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=606.0ms, pairings=42, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=346.6ms, pairings=23, trials=1
+  => policy_size  20  5  3  Y  554.57  2.55  38.0  1.0  3.0  0.0  1.00
+
+[Config] n_b=20, m=5, t_b=3, filter=N
+  Round 1/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=1210.1ms, pairings=85, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=1003.5ms, pairings=71, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=906.9ms, pairings=64, trials=1
+  => policy_size  20  5  3  N  1040.14  3.04  73.3  1.0  5.0  0.0  1.00
+
+[Config] n_b=30, m=5, t_b=3, filter=Y
+  Round 1/3...
+  [seller] n_b=30, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=708.2ms, pairings=49, trials=1
+  Round 2/3...
+  [seller] n_b=30, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=791.1ms, pairings=55, trials=1
+  Round 3/3...
+  [seller] n_b=30, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=889.4ms, pairings=61, trials=1
+  => policy_size  30  5  3  Y  796.25  2.80  55.0  1.0  3.0  0.0  1.00
+
+[Config] n_b=30, m=5, t_b=3, filter=N
+  Round 1/3...
+  [seller] n_b=30, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=1430.7ms, pairings=99, trials=1
+  Round 2/3...
+  [seller] n_b=30, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=1448.4ms, pairings=103, trials=1
+  Round 3/3...
+  [seller] n_b=30, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=1370.7ms, pairings=96, trials=1
+  => policy_size  30  5  3  N  1416.60  3.42  99.3  1.0  5.0  0.0  1.00
+
+[Config] n_b=50, m=5, t_b=3, filter=Y
+  Round 1/3...
+  [seller] n_b=50, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=1191.0ms, pairings=83, trials=1
+  Round 2/3...
+  [seller] n_b=50, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=666.4ms, pairings=46, trials=1
+  Round 3/3...
+  [seller] n_b=50, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=739.9ms, pairings=51, trials=1
+  => policy_size  50  5  3  Y  865.75  2.87  60.0  1.0  3.0  0.0  1.00
+
+[Config] n_b=50, m=5, t_b=3, filter=N
+  Round 1/3...
+  [seller] n_b=50, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=2451.3ms, pairings=174, trials=1
+  Round 2/3...
+  [seller] n_b=50, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=2887.1ms, pairings=208, trials=1
+  Round 3/3...
+  [seller] n_b=50, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=2708.2ms, pairings=193, trials=1
+  => policy_size  50  5  3  N  2682.25  4.68  191.7  1.0  5.0  0.0  1.00
+
+[Config] n_b=20, m=3, t_b=3, filter=Y
+  Round 1/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=395.9ms, pairings=26, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=227.9ms, pairings=14, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=601.9ms, pairings=41, trials=1
+  => buyer_attrs  20  3  3  Y  408.57  2.41  27.0  1.0  3.0  0.0  1.00
+
+[Config] n_b=20, m=3, t_b=3, filter=N
+  Round 1/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=546.9ms, pairings=37, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=485.2ms, pairings=33, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=156.0ms, pairings=9, trials=1
+  => buyer_attrs  20  3  3  N  396.04  2.40  26.3  1.0  3.0  0.0  1.00
+
+[Config] n_b=20, m=5, t_b=3, filter=Y
+  Round 1/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=433.6ms, pairings=29, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=402.0ms, pairings=27, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=402.1ms, pairings=27, trials=1
+  => buyer_attrs  20  5  3  Y  412.58  2.41  27.7  1.0  3.0  0.0  1.00
+
+[Config] n_b=20, m=5, t_b=3, filter=N
+  Round 1/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=709.0ms, pairings=49, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=1142.8ms, pairings=81, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=1111.8ms, pairings=78, trials=1
+  => buyer_attrs  20  5  3  N  987.89  2.99  69.3  1.0  5.0  0.0  1.00
+
+[Config] n_b=20, m=7, t_b=3, filter=Y
+  Round 1/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=515.8ms, pairings=35, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=483.2ms, pairings=33, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=483.9ms, pairings=33, trials=1
+  => buyer_attrs  20  7  3  Y  494.29  2.49  33.7  1.0  3.0  0.0  1.00
+
+[Config] n_b=20, m=7, t_b=3, filter=N
+  Round 1/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=7 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=1676.9ms, pairings=119, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=7 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=1414.5ms, pairings=101, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=7 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=1621.0ms, pairings=115, trials=1
+  => buyer_attrs  20  7  3  N  1570.83  3.57  111.7  1.0  7.0  0.0  1.00
+
+[Config] n_b=20, m=10, t_b=3, filter=Y
+  Round 1/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=528.8ms, pairings=36, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=388.0ms, pairings=26, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=375.5ms, pairings=25, trials=1
+  => buyer_attrs  20  10  3  Y  430.76  2.43  29.0  1.0  3.0  0.0  1.00
+
+[Config] n_b=20, m=10, t_b=3, filter=N
+  Round 1/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=10 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=2444.1ms, pairings=174, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=10 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=2535.4ms, pairings=180, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=10 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=2375.4ms, pairings=171, trials=1
+  => buyer_attrs  20  10  3  N  2451.67  4.45  175.0  1.0  10.0  0.0  1.00
+
+[Config] n_b=20, m=5, t_b=2, filter=Y
+  Round 1/3...
+  [seller] n_b=20, t_b=2  OK
+    filtered=2 (FP=0), shares found=2 SUCCESS
+    -> SUCCESS, time=528.9ms, pairings=36, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=2  OK
+    filtered=2 (FP=0), shares found=2 SUCCESS
+    -> SUCCESS, time=509.8ms, pairings=35, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=2  OK
+    filtered=2 (FP=0), shares found=2 SUCCESS
+    -> SUCCESS, time=348.9ms, pairings=23, trials=1
+  => threshold  20  5  2  Y  462.54  2.26  31.3  1.0  2.0  0.0  1.00
+
+[Config] n_b=20, m=5, t_b=2, filter=N
+  Round 1/3...
+  [seller] n_b=20, t_b=2  OK
+    filtered=5 (FP=0), shares found=2 SUCCESS
+    -> SUCCESS, time=1165.6ms, pairings=82, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=2  OK
+    filtered=5 (FP=0), shares found=2 SUCCESS
+    -> SUCCESS, time=994.8ms, pairings=70, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=2  OK
+    filtered=5 (FP=0), shares found=2 SUCCESS
+    -> SUCCESS, time=1075.6ms, pairings=75, trials=1
+  => threshold  20  5  2  N  1078.67  2.88  75.7  1.0  5.0  0.0  1.00
+
+[Config] n_b=20, m=5, t_b=3, filter=Y
+  Round 1/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=339.0ms, pairings=22, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=387.9ms, pairings=26, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=3 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=489.1ms, pairings=33, trials=1
+  => threshold  20  5  3  Y  405.31  2.41  27.0  1.0  3.0  0.0  1.00
+
+[Config] n_b=20, m=5, t_b=3, filter=N
+  Round 1/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=994.3ms, pairings=69, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=915.1ms, pairings=64, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=3  OK
+    filtered=5 (FP=0), shares found=3 SUCCESS
+    -> SUCCESS, time=978.5ms, pairings=68, trials=1
+  => threshold  20  5  3  N  962.64  2.96  67.0  1.0  5.0  0.0  1.00
+
+[Config] n_b=20, m=5, t_b=4, filter=Y
+  Round 1/3...
+  [seller] n_b=20, t_b=4  OK
+    filtered=4 (FP=0), shares found=4 SUCCESS
+    -> SUCCESS, time=821.0ms, pairings=57, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=4  OK
+    filtered=4 (FP=0), shares found=4 SUCCESS
+    -> SUCCESS, time=791.2ms, pairings=55, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=4  OK
+    filtered=4 (FP=0), shares found=4 SUCCESS
+    -> SUCCESS, time=630.0ms, pairings=43, trials=1
+  => threshold  20  5  4  Y  747.38  3.05  51.7  1.0  4.0  0.0  1.00
+
+[Config] n_b=20, m=5, t_b=4, filter=N
+  Round 1/3...
+  [seller] n_b=20, t_b=4  OK
+    filtered=5 (FP=0), shares found=4 SUCCESS
+    -> SUCCESS, time=974.4ms, pairings=68, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=4  OK
+    filtered=5 (FP=0), shares found=4 SUCCESS
+    -> SUCCESS, time=968.0ms, pairings=68, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=4  OK
+    filtered=5 (FP=0), shares found=4 SUCCESS
+    -> SUCCESS, time=910.4ms, pairings=63, trials=1
+  => threshold  20  5  4  N  950.90  3.25  66.3  1.0  5.0  0.0  1.00
+
+[Config] n_b=20, m=5, t_b=5, filter=Y
+  Round 1/3...
+  [seller] n_b=20, t_b=5  OK
+    filtered=5 (FP=0), shares found=5 SUCCESS
+    -> SUCCESS, time=786.3ms, pairings=54, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=5  OK
+    filtered=5 (FP=0), shares found=5 SUCCESS
+    -> SUCCESS, time=809.5ms, pairings=56, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=5  OK
+    filtered=5 (FP=0), shares found=5 SUCCESS
+    -> SUCCESS, time=671.5ms, pairings=46, trials=1
+  => threshold  20  5  5  Y  755.76  3.26  52.0  1.0  5.0  0.0  1.00
+
+[Config] n_b=20, m=5, t_b=5, filter=N
+  Round 1/3...
+  [seller] n_b=20, t_b=5  OK
+    filtered=5 (FP=0), shares found=5 SUCCESS
+    -> SUCCESS, time=672.6ms, pairings=46, trials=1
+  Round 2/3...
+  [seller] n_b=20, t_b=5  OK
+    filtered=5 (FP=0), shares found=5 SUCCESS
+    -> SUCCESS, time=626.0ms, pairings=43, trials=1
+  Round 3/3...
+  [seller] n_b=20, t_b=5  OK
+    filtered=5 (FP=0), shares found=5 SUCCESS
+    -> SUCCESS, time=1016.9ms, pairings=71, trials=1
+  => threshold  20  5  5  N  771.81  3.27  53.3  1.0  5.0  0.0  1.00
+
+Results saved to prime_deal_buyer_bench_final.csv

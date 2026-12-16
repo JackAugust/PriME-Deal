@@ -1,0 +1,68 @@
+PriME‑Deal ZKP Performance on BN254
+
+Circuit written to buyer_nb10_tb3_m5.circom
+policy_sm       n_b= 10 m= 5 t_b=3 filt=True fake= 0 | prove=583.23ms verify=534.45ms (3/3)
+policy_sm       n_b= 10 m= 5 t_b=3 filt=False fake= 0 | prove=595.37ms verify=540.45ms (3/3)
+Circuit written to buyer_nb20_tb3_m5.circom
+policy_sm       n_b= 20 m= 5 t_b=3 filt=True fake= 0 | prove=587.04ms verify=547.54ms (3/3)
+policy_sm       n_b= 20 m= 5 t_b=3 filt=False fake= 0 | prove=592.61ms verify=524.70ms (3/3)
+Circuit written to buyer_nb30_tb3_m5.circom
+policy_sm       n_b= 30 m= 5 t_b=3 filt=True fake= 0 | prove=593.99ms verify=535.74ms (3/3)
+policy_sm       n_b= 30 m= 5 t_b=3 filt=False fake= 0 | prove=582.63ms verify=540.39ms (3/3)
+Circuit written to buyer_nb50_tb3_m5.circom
+policy_sm       n_b= 50 m= 5 t_b=3 filt=True fake= 0 | prove=662.95ms verify=612.20ms (3/3)
+policy_sm       n_b= 50 m= 5 t_b=3 filt=False fake= 0 | prove=626.48ms verify=563.99ms (3/3)
+Circuit written to buyer_nb20_tb3_m3.circom
+attrs_sm        n_b= 20 m= 3 t_b=3 filt=True fake= 0 | prove=583.20ms verify=536.49ms (3/3)
+attrs_sm        n_b= 20 m= 3 t_b=3 filt=False fake= 0 | prove=582.48ms verify=541.36ms (3/3)
+attrs_sm        n_b= 20 m= 5 t_b=3 filt=True fake= 0 | prove=595.57ms verify=535.15ms (3/3)
+attrs_sm        n_b= 20 m= 5 t_b=3 filt=False fake= 0 | prove=613.41ms verify=546.74ms (3/3)
+Circuit written to buyer_nb20_tb3_m7.circom
+attrs_sm        n_b= 20 m= 7 t_b=3 filt=True fake= 0 | prove=589.49ms verify=542.13ms (3/3)
+attrs_sm        n_b= 20 m= 7 t_b=3 filt=False fake= 0 | prove=597.23ms verify=557.62ms (3/3)
+Circuit written to buyer_nb20_tb3_m10.circom
+attrs_sm        n_b= 20 m=10 t_b=3 filt=True fake= 0 | prove=594.24ms verify=535.00ms (3/3)
+attrs_sm        n_b= 20 m=10 t_b=3 filt=False fake= 0 | prove=592.16ms verify=532.66ms (3/3)
+Circuit written to buyer_nb20_tb2_m5.circom
+threshold_sm    n_b= 20 m= 5 t_b=2 filt=True fake= 0 | prove=604.97ms verify=538.84ms (3/3)
+threshold_sm    n_b= 20 m= 5 t_b=2 filt=False fake= 0 | prove=601.49ms verify=547.07ms (3/3)
+threshold_sm    n_b= 20 m= 5 t_b=3 filt=True fake= 0 | prove=590.14ms verify=543.29ms (3/3)
+threshold_sm    n_b= 20 m= 5 t_b=3 filt=False fake= 0 | prove=583.61ms verify=546.12ms (3/3)
+Circuit written to buyer_nb20_tb4_m5.circom
+threshold_sm    n_b= 20 m= 5 t_b=4 filt=True fake= 0 | prove=581.60ms verify=526.91ms (3/3)
+threshold_sm    n_b= 20 m= 5 t_b=4 filt=False fake= 0 | prove=585.62ms verify=531.36ms (3/3)
+Circuit written to buyer_nb20_tb5_m5.circom
+threshold_sm    n_b= 20 m= 5 t_b=5 filt=True fake= 0 | prove=597.97ms verify=541.98ms (3/3)
+threshold_sm    n_b= 20 m= 5 t_b=5 filt=False fake= 0 | prove=580.66ms verify=534.90ms (3/3)
+
+--- Large scale ---
+Circuit written to buyer_nb100_tb5_m20.circom
+large_nb        n_b=100 m=20 t_b=5 filt=True fake= 0 | prove=606.09ms verify=530.11ms (2/2)
+Circuit written to buyer_nb200_tb5_m20.circom
+large_nb        n_b=200 m=20 t_b=5 filt=True fake= 0 | prove=594.87ms verify=530.90ms (2/2)
+Circuit written to buyer_nb300_tb5_m20.circom
+large_nb        n_b=300 m=20 t_b=5 filt=True fake= 0 | prove=592.62ms verify=536.24ms (2/2)
+Circuit written to buyer_nb500_tb5_m20.circom
+large_nb        n_b=500 m=20 t_b=5 filt=True fake= 0 | prove=593.11ms verify=541.61ms (2/2)
+large_m         n_b=200 m=20 t_b=5 filt=True fake= 0 | prove=604.12ms verify=529.43ms (2/2)
+Circuit written to buyer_nb200_tb5_m30.circom
+large_m         n_b=200 m=30 t_b=5 filt=True fake= 0 | prove=598.44ms verify=535.38ms (2/2)
+Circuit written to buyer_nb200_tb5_m50.circom
+large_m         n_b=200 m=50 t_b=5 filt=True fake= 0 | prove=611.90ms verify=552.13ms (2/2)
+
+--- False‑positive stress ---
+fp_stress       n_b=200 m=20 t_b=5 filt=True fake= 0 | prove=613.62ms verify=536.27ms (2/2)
+fp_stress       n_b=200 m=20 t_b=5 filt=True fake=10 | prove=592.38ms verify=537.00ms (2/2)
+fp_stress       n_b=200 m=20 t_b=5 filt=True fake=20 | prove=608.59ms verify=534.36ms (2/2)
+fp_stress       n_b=200 m=20 t_b=5 filt=True fake=50 | prove=598.78ms verify=533.81ms (2/2)
+
+Performance data written to performance.csv
+
+PriME‑Deal ZKP Performance on BN254
+
+
+--- Large scale ---
+Circuit written to buyer_nb500_tb5_m50.circom
+large_nb        n_b=500 m=50 t_b=5 filt=True fake= 0 | prove=619.53ms verify=545.77ms (2/2)
+
+Performance data written to performance.csv

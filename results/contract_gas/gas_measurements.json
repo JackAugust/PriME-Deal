@@ -1,0 +1,23 @@
+{
+  "environment": {
+    "evm": "Hardhat local EVM",
+    "solidity": "0.8.20 viaIR=true",
+    "curve": "BN254",
+    "node": "v22.22.3"
+  },
+  "full_state_machine": {
+    "list": 180733,
+    "buy": 319435,
+    "reveal": 253326,
+    "challengeRequest": 31671,
+    "challenge_3_proofs": 626721,
+    "settle": 47869,
+    "reclaim": 45589
+  },
+  "minimal_aggregated_contract": {
+    "list": 67781,
+    "buy": 234240,
+    "verifyProof_estimate": 214347
+  },
+  "invalid_proof_reverts": true
+}

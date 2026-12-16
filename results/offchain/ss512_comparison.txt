@@ -1,0 +1,179 @@
+PriME‑Deal Full Performance Evaluation on SS512
+
+=== Micro‑benchmarks on SS512 ===
+pair (G1,G1) : 0.555 ms
+G1 ** ZR    : 0.737 ms
+H1 to G1    : 1.665 ms
+H3 to ZR    : 0.001502 ms
+
+=== Seller Publish Time (SS512) ===
+n_b= 50  145.68 ms
+n_b=100  284.74 ms
+n_b=200  565.04 ms
+n_b=300  842.31 ms
+n_b=500  1403.38 ms
+
+=== Buyer Reconstruction Performance (SS512) ===
+policy_sm n_b=10 m= 5 t_b=3 filter=Y recon=11.09ms pair=15.0 succ=1.00 fp=0.0
+policy_sm n_b=10 m= 5 t_b=3 filter=N recon=22.43ms pair=36.0 succ=1.00 fp=0.0
+policy_sm n_b=20 m= 5 t_b=3 filter=Y recon=21.13ms pair=33.7 succ=1.00 fp=0.0
+policy_sm n_b=20 m= 5 t_b=3 filter=N recon=43.96ms pair=75.7 succ=1.00 fp=0.0
+policy_sm n_b=30 m= 5 t_b=3 filter=Y recon=27.85ms pair=46.0 succ=1.00 fp=0.0
+policy_sm n_b=30 m= 5 t_b=3 filter=N recon=60.64ms pair=107.0 succ=1.00 fp=0.0
+policy_sm n_b=40 m= 5 t_b=3 filter=Y recon=31.60ms pair=53.0 succ=1.00 fp=0.0
+policy_sm n_b=40 m= 5 t_b=3 filter=N recon=77.51ms pair=138.0 succ=1.00 fp=0.0
+policy_sm n_b=50 m= 5 t_b=3 filter=Y recon=32.99ms pair=55.7 succ=1.00 fp=0.0
+policy_sm n_b=50 m= 5 t_b=3 filter=N recon=91.86ms pair=165.0 succ=1.00 fp=0.0
+attrs_sm n_b=10 m= 3 t_b=3 filter=Y recon=11.48ms pair=15.7 succ=1.00 fp=0.0
+attrs_sm n_b=10 m= 3 t_b=3 filter=N recon=9.05ms pair=11.3 succ=1.00 fp=0.0
+attrs_sm n_b=10 m= 4 t_b=3 filter=Y recon=11.26ms pair=15.3 succ=1.00 fp=0.0
+attrs_sm n_b=10 m= 4 t_b=3 filter=N recon=16.07ms pair=24.0 succ=1.00 fp=0.0
+attrs_sm n_b=10 m= 5 t_b=3 filter=Y recon=11.28ms pair=15.3 succ=1.00 fp=0.0
+attrs_sm n_b=10 m= 5 t_b=3 filter=N recon=21.85ms pair=35.0 succ=1.00 fp=0.0
+attrs_sm n_b=10 m= 6 t_b=3 filter=Y recon=12.01ms pair=16.7 succ=1.00 fp=0.0
+attrs_sm n_b=10 m= 6 t_b=3 filter=N recon=26.77ms pair=44.0 succ=1.00 fp=0.0
+attrs_sm n_b=10 m= 7 t_b=3 filter=Y recon=11.50ms pair=15.7 succ=1.00 fp=0.0
+attrs_sm n_b=10 m= 7 t_b=3 filter=N recon=32.73ms pair=55.0 succ=1.00 fp=0.0
+attrs_sm n_b=10 m= 8 t_b=3 filter=Y recon=10.57ms pair=14.0 succ=1.00 fp=0.0
+attrs_sm n_b=10 m= 8 t_b=3 filter=N recon=35.07ms pair=59.3 succ=1.00 fp=0.0
+attrs_sm n_b=10 m= 9 t_b=3 filter=Y recon=12.16ms pair=17.0 succ=1.00 fp=0.0
+attrs_sm n_b=10 m= 9 t_b=3 filter=N recon=43.38ms pair=74.7 succ=1.00 fp=0.0
+attrs_sm n_b=10 m=10 t_b=3 filter=Y recon=12.73ms pair=18.0 succ=1.00 fp=0.0
+attrs_sm n_b=10 m=10 t_b=3 filter=N recon=51.83ms pair=90.0 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 3 t_b=3 filter=Y recon=22.42ms pair=36.0 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 3 t_b=3 filter=N recon=21.16ms pair=33.7 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 4 t_b=3 filter=Y recon=28.94ms pair=48.0 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 4 t_b=3 filter=N recon=30.86ms pair=51.3 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 5 t_b=3 filter=Y recon=19.84ms pair=31.3 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 5 t_b=3 filter=N recon=44.78ms pair=77.3 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 6 t_b=3 filter=Y recon=17.41ms pair=26.7 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 6 t_b=3 filter=N recon=54.34ms pair=95.0 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 7 t_b=3 filter=Y recon=18.56ms pair=29.0 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 7 t_b=3 filter=N recon=69.48ms pair=123.0 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 8 t_b=3 filter=Y recon=21.97ms pair=35.0 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 8 t_b=3 filter=N recon=76.18ms pair=135.3 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 9 t_b=3 filter=Y recon=23.19ms pair=37.3 succ=1.00 fp=0.0
+attrs_sm n_b=20 m= 9 t_b=3 filter=N recon=86.24ms pair=154.0 succ=1.00 fp=0.0
+attrs_sm n_b=20 m=10 t_b=3 filter=Y recon=18.81ms pair=29.3 succ=1.00 fp=0.0
+attrs_sm n_b=20 m=10 t_b=3 filter=N recon=98.42ms pair=176.3 succ=1.00 fp=0.0
+attrs_sm n_b=30 m= 3 t_b=3 filter=Y recon=25.67ms pair=42.0 succ=1.00 fp=0.0
+attrs_sm n_b=30 m= 3 t_b=3 filter=N recon=23.98ms pair=39.0 succ=1.00 fp=0.0
+attrs_sm n_b=30 m= 4 t_b=3 filter=Y recon=34.37ms pair=58.3 succ=1.00 fp=0.0
+attrs_sm n_b=30 m= 4 t_b=3 filter=N recon=44.58ms pair=77.0 succ=1.00 fp=0.0
+attrs_sm n_b=30 m= 5 t_b=3 filter=Y recon=35.76ms pair=60.7 succ=1.00 fp=0.0
+attrs_sm n_b=30 m= 5 t_b=3 filter=N recon=59.29ms pair=104.3 succ=1.00 fp=0.0
+attrs_sm n_b=30 m= 6 t_b=3 filter=Y recon=27.79ms pair=46.0 succ=1.00 fp=0.0
+attrs_sm n_b=30 m= 6 t_b=3 filter=N recon=85.10ms pair=152.3 succ=1.00 fp=0.0
+attrs_sm n_b=30 m= 7 t_b=3 filter=Y recon=33.11ms pair=55.7 succ=1.00 fp=0.0
+attrs_sm n_b=30 m= 7 t_b=3 filter=N recon=97.77ms pair=175.7 succ=1.00 fp=0.0
+attrs_sm n_b=30 m= 8 t_b=3 filter=Y recon=34.69ms pair=58.7 succ=1.00 fp=0.0
+attrs_sm n_b=30 m= 8 t_b=3 filter=N recon=110.04ms pair=198.3 succ=1.00 fp=0.0
+attrs_sm n_b=30 m= 9 t_b=3 filter=Y recon=33.75ms pair=57.0 succ=1.00 fp=0.0
+attrs_sm n_b=30 m= 9 t_b=3 filter=N recon=124.32ms pair=224.7 succ=1.00 fp=0.0
+attrs_sm n_b=30 m=10 t_b=3 filter=Y recon=30.74ms pair=51.3 succ=1.00 fp=0.0
+attrs_sm n_b=30 m=10 t_b=3 filter=N recon=141.99ms pair=257.7 succ=1.00 fp=0.0
+attrs_sm n_b=40 m= 3 t_b=3 filter=Y recon=40.68ms pair=70.0 succ=1.00 fp=0.0
+attrs_sm n_b=40 m= 3 t_b=3 filter=N recon=44.96ms pair=78.0 succ=1.00 fp=0.0
+attrs_sm n_b=40 m= 4 t_b=3 filter=Y recon=27.96ms pair=46.3 succ=1.00 fp=0.0
+attrs_sm n_b=40 m= 4 t_b=3 filter=N recon=51.21ms pair=89.3 succ=1.00 fp=0.0
+attrs_sm n_b=40 m= 5 t_b=3 filter=Y recon=33.15ms pair=56.0 succ=1.00 fp=0.0
+attrs_sm n_b=40 m= 5 t_b=3 filter=N recon=85.41ms pair=152.7 succ=1.00 fp=0.0
+attrs_sm n_b=40 m= 6 t_b=3 filter=Y recon=32.35ms pair=54.3 succ=1.00 fp=0.0
+attrs_sm n_b=40 m= 6 t_b=3 filter=N recon=95.23ms pair=170.7 succ=1.00 fp=0.0
+attrs_sm n_b=40 m= 7 t_b=3 filter=Y recon=34.32ms pair=58.0 succ=1.00 fp=0.0
+attrs_sm n_b=40 m= 7 t_b=3 filter=N recon=115.75ms pair=208.3 succ=1.00 fp=0.0
+attrs_sm n_b=40 m= 8 t_b=3 filter=Y recon=41.19ms pair=71.0 succ=1.00 fp=0.0
+attrs_sm n_b=40 m= 8 t_b=3 filter=N recon=141.65ms pair=256.3 succ=1.00 fp=0.0
+attrs_sm n_b=40 m= 9 t_b=3 filter=Y recon=47.08ms pair=81.7 succ=1.00 fp=0.0
+attrs_sm n_b=40 m= 9 t_b=3 filter=N recon=158.70ms pair=287.3 succ=1.00 fp=0.0
+attrs_sm n_b=40 m=10 t_b=3 filter=Y recon=28.63ms pair=47.3 succ=1.00 fp=0.0
+attrs_sm n_b=40 m=10 t_b=3 filter=N recon=190.98ms pair=347.3 succ=1.00 fp=0.0
+attrs_sm n_b=50 m= 3 t_b=3 filter=Y recon=60.53ms pair=106.7 succ=1.00 fp=0.0
+attrs_sm n_b=50 m= 3 t_b=3 filter=N recon=49.51ms pair=86.3 succ=1.00 fp=0.0
+attrs_sm n_b=50 m= 4 t_b=3 filter=Y recon=50.80ms pair=88.7 succ=1.00 fp=0.0
+attrs_sm n_b=50 m= 4 t_b=3 filter=N recon=66.43ms pair=117.3 succ=1.00 fp=0.0
+attrs_sm n_b=50 m= 5 t_b=3 filter=Y recon=24.98ms pair=40.7 succ=1.00 fp=0.0
+attrs_sm n_b=50 m= 5 t_b=3 filter=N recon=103.04ms pair=185.7 succ=1.00 fp=0.0
+attrs_sm n_b=50 m= 6 t_b=3 filter=Y recon=43.74ms pair=75.3 succ=1.00 fp=0.0
+attrs_sm n_b=50 m= 6 t_b=3 filter=N recon=122.12ms pair=220.0 succ=1.00 fp=0.0
+attrs_sm n_b=50 m= 7 t_b=3 filter=Y recon=48.99ms pair=85.0 succ=1.00 fp=0.0
+attrs_sm n_b=50 m= 7 t_b=3 filter=N recon=157.74ms pair=285.7 succ=1.00 fp=0.0
+attrs_sm n_b=50 m= 8 t_b=3 filter=Y recon=33.47ms pair=56.7 succ=1.00 fp=0.0
+attrs_sm n_b=50 m= 8 t_b=3 filter=N recon=170.62ms pair=308.7 succ=1.00 fp=0.0
+attrs_sm n_b=50 m= 9 t_b=3 filter=Y recon=52.12ms pair=90.3 succ=1.00 fp=0.0
+attrs_sm n_b=50 m= 9 t_b=3 filter=N recon=204.91ms pair=372.7 succ=1.00 fp=0.0
+attrs_sm n_b=50 m=10 t_b=3 filter=Y recon=43.82ms pair=75.3 succ=1.00 fp=0.0
+attrs_sm n_b=50 m=10 t_b=3 filter=N recon=240.64ms pair=440.0 succ=1.00 fp=0.0
+threshold_sm n_b=10 m= 5 t_b=2 filter=Y recon=8.17ms pair=10.0 succ=1.00 fp=0.0
+threshold_sm n_b=10 m= 5 t_b=2 filter=N recon=25.14ms pair=41.0 succ=1.00 fp=0.0
+threshold_sm n_b=10 m= 5 t_b=3 filter=Y recon=13.11ms pair=18.3 succ=1.00 fp=0.0
+threshold_sm n_b=10 m= 5 t_b=3 filter=N recon=23.50ms pair=38.0 succ=1.00 fp=0.0
+threshold_sm n_b=10 m= 5 t_b=4 filter=Y recon=15.74ms pair=23.3 succ=1.00 fp=0.0
+threshold_sm n_b=10 m= 5 t_b=4 filter=N recon=22.63ms pair=36.0 succ=1.00 fp=0.0
+threshold_sm n_b=10 m= 5 t_b=5 filter=Y recon=18.85ms pair=28.7 succ=1.00 fp=0.0
+threshold_sm n_b=10 m= 5 t_b=5 filter=N recon=17.35ms pair=26.0 succ=1.00 fp=0.0
+threshold_sm n_b=20 m= 5 t_b=2 filter=Y recon=17.26ms pair=26.7 succ=1.00 fp=0.0
+threshold_sm n_b=20 m= 5 t_b=2 filter=N recon=49.15ms pair=85.3 succ=1.00 fp=0.0
+threshold_sm n_b=20 m= 5 t_b=3 filter=Y recon=22.64ms pair=36.3 succ=1.00 fp=0.0
+threshold_sm n_b=20 m= 5 t_b=3 filter=N recon=38.83ms pair=66.3 succ=1.00 fp=0.0
+threshold_sm n_b=20 m= 5 t_b=4 filter=Y recon=27.44ms pair=45.0 succ=1.00 fp=0.0
+threshold_sm n_b=20 m= 5 t_b=4 filter=N recon=33.72ms pair=56.7 succ=1.00 fp=0.0
+threshold_sm n_b=20 m= 5 t_b=5 filter=Y recon=29.17ms pair=47.7 succ=1.00 fp=0.0
+threshold_sm n_b=20 m= 5 t_b=5 filter=N recon=36.72ms pair=62.0 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=2 filter=Y recon=63.13ms pair=111.7 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=2 filter=N recon=499.80ms pair=920.0 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=3 filter=Y recon=88.87ms pair=158.7 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=3 filter=N recon=461.81ms pair=847.7 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=4 filter=Y recon=111.30ms pair=199.3 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=4 filter=N recon=434.33ms pair=796.3 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=5 filter=Y recon=169.16ms pair=306.7 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=5 filter=N recon=419.64ms pair=770.0 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=6 filter=Y recon=169.82ms pair=308.0 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=6 filter=N recon=399.13ms pair=729.7 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=7 filter=Y recon=198.88ms pair=361.3 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=7 filter=N recon=381.96ms pair=699.0 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=8 filter=Y recon=182.98ms pair=330.3 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=8 filter=N recon=339.89ms pair=620.3 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=9 filter=Y recon=229.27ms pair=414.7 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=9 filter=N recon=319.61ms pair=582.7 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=10 filter=Y recon=309.90ms pair=564.0 succ=1.00 fp=0.0
+threshold_sm n_b=100 m=10 t_b=10 filter=N recon=276.09ms pair=498.0 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=2 filter=Y recon=130.02ms pair=235.7 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=2 filter=N recon=959.34ms pair=1765.0 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=3 filter=Y recon=118.32ms pair=213.3 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=3 filter=N recon=896.71ms pair=1652.0 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=4 filter=Y recon=279.95ms pair=511.3 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=4 filter=N recon=888.30ms pair=1636.7 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=5 filter=Y recon=296.54ms pair=542.3 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=5 filter=N recon=852.76ms pair=1566.0 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=6 filter=Y recon=387.38ms pair=707.7 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=6 filter=N recon=737.49ms pair=1353.7 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=7 filter=Y recon=324.06ms pair=592.3 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=7 filter=N recon=745.89ms pair=1366.0 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=8 filter=Y recon=516.44ms pair=946.3 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=8 filter=N recon=650.36ms pair=1192.0 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=9 filter=Y recon=454.54ms pair=828.3 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=9 filter=N recon=572.44ms pair=1046.7 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=10 filter=Y recon=544.37ms pair=999.0 succ=1.00 fp=0.0
+threshold_sm n_b=200 m=10 t_b=10 filter=N recon=648.78ms pair=1192.3 succ=1.00 fp=0.0
+
+--- Detailed Breakdown (n_b=50, m=5, t_b=3, filter=Y) ---
+    Detail (1st round): filter=0.034ms, okvs_decode=0.002ms, pairing=25.397ms (pairs=47), interp=0.155ms
+
+--- Large scale ---
+large_nb n_b=100 recon=149.97ms pair=272.0
+large_nb n_b=200 recon=349.61ms pair=642.0
+large_nb n_b=300 recon=411.86ms pair=755.5
+large_nb n_b=400 recon=357.82ms pair=651.5
+large_nb n_b=500 recon=413.10ms pair=758.0
+large_m m=10 recon=218.12ms pair=396.5
+large_m m=20 recon=432.50ms pair=797.0
+large_m m=30 recon=255.61ms pair=467.0
+large_m m=40 recon=250.27ms pair=457.0
+large_m m=50 recon=301.29ms pair=552.5
+
+--- False‑positive stress ---
+fp_stress fake= 0 recon=248.19ms pair=453.0 fp=0.0
+fp_stress fake=10 recon=348.03ms pair=637.0 fp=0.0
+fp_stress fake=20 recon=290.50ms pair=528.5 fp=0.0
+fp_stress fake=50 recon=241.53ms pair=439.5 fp=0.0
