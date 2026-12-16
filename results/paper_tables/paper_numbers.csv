@@ -7,5 +7,5 @@ buyer_reconstruction,"(200,20,5)",reconstruct_time,8289.82,ms,results/offchain/b
 buyer_reconstruction,"(500,20,5)",reconstruct_time,21672.46,ms,results/offchain/buyer_extended_bn254.txt
 zkp_legacy_arithmetic,"(200,20,5)",prove_time,594.87,ms,results/zkp/legacy_arithmetic_prove_verify.csv
 zkp_legacy_arithmetic,"(200,20,5)",verify_time,530.90,ms,results/zkp/legacy_arithmetic_prove_verify.csv
-comparison_fuzzy_ibme,"n_b=500,m=20,t_b=5",encrypt_time,690890.91,ms,results/comparison/fuzzy_ibme_bn254.csv
-comparison_fuzzy_ibme,"n_b=500,m=20,t_b=5",decrypt_time,44.59,ms,results/comparison/fuzzy_ibme_bn254.csv
+comparison_fuzzy_ibme,"n_b=500,m=20,t_b=5",encrypt_time,690890.91,ms,results/comparison/fuzzy_ibme_comparison_ss512.csv
+comparison_fuzzy_ibme,"n_b=500,m=20,t_b=5",decrypt_time,44.59,ms,results/comparison/fuzzy_ibme_comparison_ss512.csv

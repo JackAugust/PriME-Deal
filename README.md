@@ -61,8 +61,8 @@ below maps each result file to the corresponding paper item.
 | Seller publishing time vs. policy size (BN254) | `results/offchain/buyer_seller_full_bn254.txt` |
 | Buyer reconstruction time, filter on/off, scalability and false-positive table | `results/offchain/buyer_extended_bn254.txt`, `results/offchain/buyer_seller_full_bn254.txt` |
 | SS512 comparison | `results/offchain/ss512_comparison.txt` |
-| Fuzzy IB-ME baseline comparison | `results/comparison/fuzzy_ibme_bn254.csv`, `results/comparison/fuzzy_ibme_bn254_full.txt` |
-| PSME baseline | `results/comparison/psme_bn254.txt` |
+| Fuzzy IB-ME baseline comparison | `results/comparison/fuzzy_ibme_comparison_ss512.csv`, `results/comparison/fuzzy_ibme_comparison_ss512_full.txt` |
+| PSME baseline | `results/comparison/psme_comparison.txt` |
 | ZKP prove/verify timings (arithmetic circuit) | `results/zkp/legacy_arithmetic_prove_verify.csv` |
 | Per-function contract gas | `results/contract_gas/gas_measurements.csv` |
 | Paper-number summary | `results/paper_tables/paper_numbers.csv` |
@@ -167,3 +167,16 @@ npx hardhat run ../../scripts/measure_minimal_gas.js
 
 The scripts print the per-function gas as JSON. The shipped result CSV/JSON files
 were produced with the provided proof in `src/zkp/agg_test/`.
+
+## Prototype scope and limitations
+
+- `PriMEDealFull.sol` is a prototype state-machine contract for per-function gas
+  measurement. It verifies the aggregated Groth16 proof in every proof-bearing
+  function; production Merkle-proof verification, collateral accounting, and
+  the full credential/tag/pairing compliance relation are not yet implemented.
+- The ZKP benchmark circuits in `src/zkp/` measure the arithmetic
+  attribute-membership/share relation; credential, tag, and pairing checks are
+  performed off-circuit in the Charm layer. The full in-circuit pairing relation
+  remains future work.
+- OKVS and the Bloom filter are auxiliary matching structures; the off-chain
+  OKVS benchmark uses the dictionary-based simulator.
